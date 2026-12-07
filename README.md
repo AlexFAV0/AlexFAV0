@@ -1,16 +1,23 @@
-## Hi there 👋
+# Привет! Я Алекс 👋
 
-<!--
-**AlexFAV0/AlexFAV0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я разработчик-энтузиаст. Разрабатываю IT-решения для транспортных организаций, автосервисов и таксопарков.
 
-Here are some ideas to get you started:
+### 🚀 Мой текущий проект: AI-ассистент для автосервиса
+Это ВК-бот, который работает автономно на смартфоне (Android + Termux + Ubuntu) и использует локальную нейросеть для общения с клиентами и помощи водителям на линии.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Что он умеет:**
+*   Проводить глубокую диагностику авто по дереву решений.
+*   Записывать клиентов на СТО (сбор имени, телефона, даты и времени).
+*   Сохранять заявки в облачную базу (Google Sheets) в реальном времени.
+*   Генерировать контент для социальных сетей.
+*   Работать без платных API (полностью на локальном железе).
+
+### 🛠️ Мой стек технологий:
+*   **Языки:** Python, JavaScript (Google Apps Script), SQL.
+*   **Библиотеки:** vkbottle, requests, python-dotenv.
+*   **Окружение:** Termux, Proot (Ubuntu), Linux.
+*   **Нейросети:** Ollama (Qwen 2.5), Stable Diffusion.
+*   **Облака:** Google Sheets API.
+
+📫 **Как со мной связаться:** 
+*(Вставьте сюда ссылку на ваш ВК или Telegram)*
